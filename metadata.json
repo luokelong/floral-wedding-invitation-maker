@@ -1,0 +1,8 @@
+{
+  "name": "Floral Wedding Invitation Maker",
+  "description": "Customize couple names, event details, layouts & floral styles to create 100% vector printable wedding invitations and matching RSVP cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
